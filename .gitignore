@@ -1,0 +1,134 @@
+# =========================
+# 通用忽略规则
+# =========================
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE 和编辑器
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.code-workspace
+
+# =========================
+# 后端 (Java/Maven)
+# =========================
+
+# Maven
+backend/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Java
+*.class
+*.jar
+# 保留大部分驱动，但排除超过100MB的大文件
+!backend/lib/drivers/*.jar
+backend/lib/drivers/hudi-spark3-bundle-*.jar
+backend/lib/drivers/phoenix-client-*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# Logs
+*.log
+logs/
+
+# =========================
+# 前端 (Node.js/React)
+# =========================
+
+# Dependencies
+frontend/node_modules/
+node_modules/
+
+# Build output
+frontend/dist/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# =========================
+# Docker
+# =========================
+docker/mysql_data/
+docker/redis_data/
+docker/postgres_data/
+
+# =========================
+# 临时文件
+# =========================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# =========================
+# 测试和覆盖率
+# =========================
+coverage/
+.nyc_output/
+*.lcov
+jacoco.exec
+target/site/
+
+# =========================
+# 其他
+# =========================
+
+# 敏感配置文件
+application-prod.yml
+application-local.yml
+secrets/
+*.pem
+*.key
+
+# 大文件
+*.sql.gz
+*.dump
+
